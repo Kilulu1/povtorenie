@@ -31,7 +31,7 @@ $alexey->addGrade(3);
 $alexey->addGrade(4);
 $alexey->addGrade(4);
 
-$group = new Group('ИС-21');
+$group = new Group('SD-31');
 $group->addStudent($ivan);
 $group->addStudent($maria);
 $group->addStudent($alexey);
@@ -41,10 +41,10 @@ foreach ($group->getStudents() as $student) {
     printStudentInfo($student);
 }
 
-echo "\n=== Группа ===\n";
+echo "\n--- Группа ---\n";
 printGroupInfo($group);
 
-echo "\n=== Лучший студент ===\n";
+echo "\n---- Лучший студент ---\n";
 $best = $group->getBestStudent();
 if ($best !== null) {
     printStudentInfo($best);
